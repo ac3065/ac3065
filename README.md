@@ -25,7 +25,7 @@
 👉 Code: https://github.com/ac3065/task-management-system
 
 
-### 🧠 Task Management System
+### 🧠 ComponentAI
 - AI tool for generating reusable frontend components with live preview
 - Integrated Gemini API for smart, multi-framework code generation 
 
